@@ -1381,23 +1381,23 @@
  {
   "book": "ecl",
   "chapter": "ch002",
-  "after": "He closed his fist around the ring. It was cool, and heavier than it looked, and it fitted itself onto the third finger of his right hand without his putting it there, the way a hand finds the hilt it knows in the dark.",
+  "after": "It slid onto the third finger of his right hand without his putting it there, the way a hand finds a familiar hilt in the dark.",
   "image": "illustrations/ecl-002-the-ladder.webp",
   "caption": "Rising up the ladder through the black light."
  },
  {
   "book": "ecl",
   "chapter": "ch004",
-  "after": "The wolf ran on two more strides with the branch in it.",
+  "after": "The wolf ran two more strides with the branch in it.",
   "image": "illustrations/ecl-003-the-branch.webp",
   "caption": "A pine branch against an iron-backed wolf."
  },
  {
   "book": "ecl",
   "chapter": "ch004",
-  "after": "Azure Cloud Mountain rose out of the Greywood like a spearhead out of grass.",
+  "after": "Azure Cloud Mountain rose out of the Mistwood like a spearhead out of grass.",
   "image": "illustrations/ecl-004-azure-cloud-mountain.webp",
-  "caption": "Azure Cloud Mountain above the Greywood."
+  "caption": "Azure Cloud Mountain above the Mistwood."
  },
  {
   "book": "ecl",
@@ -1423,35 +1423,35 @@
  {
   "book": "ecl",
   "chapter": "ch010",
-  "after": "Black, where the rest of the rock was grey.",
+  "after": "It was black, where the rest of the rock was not.",
   "image": "illustrations/ecl-008-the-dead-cultivator-sword.webp",
   "caption": "Wen Shu's last words."
  },
  {
   "book": "ecl",
   "chapter": "ch012",
-  "after": "Ye Shuo sat down on the step beside her, and waited, the way he had waited at the Hold.",
+  "after": "Ye Shuo sat down on the step beside her and waited, the way he had waited at the Hold.",
   "image": "illustrations/ecl-009-willow-bend-sword.webp",
   "caption": "Thirty-one years."
  },
  {
   "book": "ecl",
   "chapter": "ch013",
-  "after": "Ye Shuo felt the skin on the back of his neck go cold.",
+  "after": "The skin on the back of Ye Shuo's neck went cold.",
   "image": "illustrations/ecl-010-the-faceless-shrine-sword.webp",
   "caption": "A face that is not his own."
  },
  {
   "book": "ecl",
   "chapter": "ch014",
-  "after": "\"Yield,\" Gu Ming said, through his teeth, and turned, and walked off the platform without picking up his sword.",
+  "after": "He turned and walked off the platform without picking up his sword.",
   "image": "illustrations/ecl-011-cloud-splitting-sword.webp",
   "caption": "A broken art."
  },
  {
   "book": "ecl",
   "chapter": "ch016",
-  "after": "A sliver of pale stone, as thin as paper and as wide as his palm, slid off the wall and fell to the floor.",
+  "after": "A sliver of smooth stone, as thin as paper and as wide as his palm, slid off the wall and fell to the floor.",
   "image": "illustrations/ecl-012-the-deep-current-sword.webp",
   "caption": "The Deep Current."
  },
@@ -1472,7 +1472,7 @@
  {
   "book": "ecl",
   "chapter": "ch020",
-  "after": "He walked back up the hall to his own table. Behind him, slowly, the noise came back.",
+  "after": "He walked back up the hall to his own table.",
   "image": "illustrations/ecl-015-the-feast.webp",
   "caption": "The king's feast in the hall of a thousand lanterns."
  },
@@ -1500,7 +1500,7 @@
  {
   "book": "ecl",
   "chapter": "ch024",
-  "after": "And the point of the grey sword was resting, very lightly, against the hollow of her throat.",
+  "after": "And the point of the blue sword was resting, very lightly, in the hollow of her throat.",
   "image": "illustrations/ecl-019-the-frozen-lake-sword.webp",
   "caption": "A cut shoulder, a sword at the throat."
  },
@@ -1514,21 +1514,21 @@
  {
   "book": "ecl",
   "chapter": "ch027",
-  "after": "It was like taking off a pair of boots that had been two sizes too small for a year.",
+  "after": "It was like taking off a pair of boots two sizes too small.",
   "image": "illustrations/ecl-021-hundred-streams.webp",
   "caption": "Hundred Streams Return to the Sea."
  },
  {
   "book": "ecl",
   "chapter": "ch028",
-  "after": "It went through the palm. Through the wrist. Through the arm. Through the shoulder.",
+  "after": "It went through the palm, the wrist, the arm and the shoulder.",
   "image": "illustrations/ecl-022-the-ford-sword.webp",
   "caption": "The ford below Willow Bend."
  },
  {
   "book": "ecl",
   "chapter": "ch029",
-  "after": "The Sunken Palace stopped rising when its door was level with the surface of the river, at the bottom of the funnel, a long way down.",
+  "after": "The Sunken Palace stopped rising when its door was level with the surface of the river, a long way down at the bottom of the funnel.",
   "image": "illustrations/ecl-023-the-sunken-palace-sword.webp",
   "caption": "The Sunken Palace rises."
  },
@@ -1549,14 +1549,14 @@
  {
   "book": "ecl",
   "chapter": "ch034",
-  "after": "And in the hollow of grey rock, the egg lay in a small nest of ash that had not been there a moment before.",
+  "after": "In the hollow of bare rock, the egg lay in a small nest of ash that had not been there a moment before.",
   "image": "illustrations/ecl-026-the-inner-world-v2.webp",
   "caption": "A valley inside a ring."
  },
  {
   "book": "ecl",
   "chapter": "ch036",
-  "after": "Behind it, a second room. Small. Windowless. Black.",
+  "after": "Behind it was a second room, small, windowless and black.",
   "image": "illustrations/ecl-027-the-black-room.webp",
   "caption": "The black room."
  },
@@ -1572,12 +1572,12 @@
   "chapter": "ch038",
   "after": "The seven swords fell.",
   "image": "illustrations/ecl-029-the-seven-stars-sword.webp",
-  "caption": "The Seven Stars fall."
+  "caption": "The Iron Ridge falls."
  },
  {
   "book": "ecl",
   "chapter": "ch041",
-  "after": "He did not look back. He had learned a long time ago, riding out of the gate of the Blackmoon Hold with a woman standing on the steps behind him, that if you looked back, you never left.",
+  "after": "He had learned long ago, riding out of the gate of the Blackmoon Hold with a woman standing on the steps behind him, that if you looked back, you never left.",
   "image": "illustrations/ecl-030-walking-west-v2.webp",
   "caption": "He doesn't look back."
  },
@@ -1619,7 +1619,7 @@
  {
   "book": "neo",
   "chapter": "141",
-  "after": "[Battles: 8. Fallen: 41. Wounded: 115.]",
+  "after": "Fallen: 41. Wounded: 115.",
   "image": "illustrations/neo-141-the-terrace-kingdom.webp",
   "caption": "Stage Twelve: the Terrace Kingdom."
  },
@@ -1801,14 +1801,14 @@
  {
   "book": "ecl",
   "chapter": "ch046",
-  "after": "The town was called Ninefold Ford, because nine roads met there, and it sat on both banks of a broad green river where three smaller rivers came down out of the mountains to join it.",
+  "after": "The town was called Ninefold Ford, because nine roads met there.",
   "image": "illustrations/ecl-032-ninefold-ford.webp",
   "caption": "Ninefold Ford."
  },
  {
   "book": "ecl",
   "chapter": "ch047",
-  "after": "And the man in front, the Foundation Establishment, turned from Little Shu and came for Ye Shuo along the quay like a shadow moving across water.",
+  "after": "And the man in front, the one at Foundation Establishment, turned away from Little Shu and came for Ye Shuo along the quay like a shadow moving across water.",
   "image": "illustrations/ecl-033-the-quay.webp",
   "caption": "The fight on the quay."
  },
@@ -1829,7 +1829,7 @@
  {
   "book": "ecl",
   "chapter": "ch051",
-  "after": "Then he looked along the gallery, and saw, at the far end, standing in the red light with her arms folded and her face pale and furious, Ling Shuang.",
+  "after": "At the far end, standing in the red light with her arms folded and her face white and furious, was Ling Shuang.",
   "image": "illustrations/ecl-036-the-seventh-chain-note.webp",
   "caption": "The challenge."
  },
@@ -1850,14 +1850,14 @@
  {
   "book": "ecl",
   "chapter": "ch054",
-  "after": "And in every one of them, lying very still on a bed of grey cloth with their eyes closed and their hands folded on their chests, a child.",
+  "after": "In every one, a child lay very still on a bed of plain cloth, with eyes closed and hands folded on the chest.",
   "image": "illustrations/ecl-039-the-cradles.webp",
   "caption": "The hollow of cradles."
  },
  {
   "book": "ecl",
   "chapter": "ch056",
-  "after": "A sound. Very small. Very clear. Like ice cracking on a pond in the first warm morning of spring.",
+  "after": "Very small and very clear, like ice cracking on a pond in the first warm morning of spring.",
   "image": "illustrations/ecl-040-the-first-crack-v2.webp",
   "caption": "The first crack."
  },
@@ -1871,7 +1871,7 @@
  {
   "book": "ecl",
   "chapter": "ch062",
-  "after": "She climbed out of her shell, wobbling, and tottered across the ash to him, and put her tiny beak into the flame, and ate it.",
+  "after": "She climbed out of her shell, wobbling, and tottered across the ash to him.",
   "image": "illustrations/ecl-045-the-hatching-v2.webp",
   "caption": "The phoenix hatches."
  },
@@ -1990,28 +1990,28 @@
  {
   "book": "ecl",
   "chapter": "ch005",
-  "after": "He walked across the room and stopped in front of Ye Shuo",
+  "after": "He walked across the room and stopped right in front of Ye Shuo, looking down at him from a head's height above.",
   "image": "illustrations/ecl-005-i-cant-kneel.webp",
   "caption": "He would not kneel."
  },
  {
   "book": "ecl",
   "chapter": "ch008",
-  "after": "On the fourteenth cut, he went for the place where the elder would be instead of the place where he was.",
+  "after": "On the fourteenth cut, he aimed for where the elder was going to be instead of where he was.",
   "image": "illustrations/ecl-008-two-fingers.webp",
   "caption": "The fourteenth cut."
  },
  {
   "book": "ecl",
   "chapter": "ch011",
-  "after": "He drew it in the snow with the point of the sword.",
+  "after": "He drew it in the snow with the point of the sword, a filled circle with eight lines.",
   "image": "illustrations/ecl-011-the-black-sun-in-the-snow.webp",
   "caption": "Don't draw it again."
  },
  {
   "book": "ecl",
   "chapter": "ch015",
-  "after": "He sat down on the stone seat, and crossed his legs",
+  "after": "He sat down on the stone seat, crossed his legs, laid his hands palm-up on his knees, and breathed.",
   "image": "illustrations/ecl-015-the-founders-cave.webp",
   "caption": "The vein under the mountain."
  },
@@ -2060,14 +2060,14 @@
  {
   "book": "ecl",
   "chapter": "ch040",
-  "after": "It came out of the grey jade scabbard with a sound like wind in winter grass",
+  "after": "It came out of the white jade scabbard with a sound like wind in winter grass.",
   "image": "illustrations/ecl-040-reed-drawn.webp",
   "caption": "Like water."
  },
  {
   "book": "ecl",
   "chapter": "ch049",
-  "after": "Bridges of chain. Seven of them, linking the seven peaks in a ring.",
+  "after": "They were bridges of chain, linking the peaks in a ring.",
   "image": "illustrations/ecl-046-skyreach.webp",
   "caption": "Skyreach at dawn."
  },
@@ -2081,7 +2081,7 @@
  {
   "book": "ecl",
   "chapter": "ch055",
-  "after": "He went up the stairs at her with the grey sword.",
+  "after": "He went up the stairs at her with the green sword.",
   "image": "illustrations/ecl-052-the-dusk-light.webp",
   "caption": "His root eats the dark."
  },
@@ -2095,14 +2095,14 @@
  {
   "book": "ecl",
   "chapter": "ch058",
-  "after": "She walked onto the Lantern Wharf among the kneeling fishermen, and looked round at them with large, dark, gentle eyes, and smiled.",
+  "after": "She walked onto the Lantern Wharf among the kneeling fishermen, looked round at them with large, dark, gentle eyes, and smiled.",
   "image": "illustrations/ecl-042-the-lady-of-the-second-lamp.webp",
   "caption": "The Lady of the Second Lamp."
  },
  {
   "book": "ecl",
   "chapter": "ch059",
-  "after": "The words lifted off the pages in silver letters and came down the threads into him, line by line, without a single page turning.",
+  "after": "The words lifted off the pages in silver letters and came down the threads into him line by line, without a single page turning.",
   "image": "illustrations/ecl-043-the-childrens-library.webp",
   "caption": "Forty-one breaths from forty-one villages."
  },
@@ -2151,7 +2151,7 @@
  {
   "book": "neo",
   "chapter": "155",
-  "after": "The boy stared at him. Then he turned his horse, and kicked it into a trot, and went after the others up the coast road, and did not look back.",
+  "after": "Then he turned his horse, and kicked it into a trot, and went after the others up the coast road, and did not look back.",
   "image": "illustrations/neo-155-the-coast-road.webp",
   "caption": "Sent home with the truth."
  },
@@ -2242,7 +2242,7 @@
  {
   "book": "ecl",
   "chapter": "ch065",
-  "after": "It landed on the boards beside him, very neatly, and folded its wings, and sat there.",
+  "after": "It landed very neatly on the boards beside him, folded its wings and sat there.",
   "image": "illustrations/ecl-062-the-paper-crane.webp",
   "caption": "A crane from the Lady."
  },
@@ -2251,7 +2251,7 @@
   "chapter": "ch066",
   "after": "And at the foot of the door, small and white against the white stone, sat a child.",
   "image": "illustrations/ecl-063-the-child-at-the-door.webp",
-  "caption": "Xie Ling at the door."
+  "caption": "Xie Ya at the door."
  },
  {
   "book": "ecl",
@@ -2382,7 +2382,7 @@
  {
   "book": "ecl",
   "chapter": "ch070",
-  "after": "He picked up a fish out of the bucket, and gutted it, in one stroke, without a sound.",
+  "after": "He picked a fish out of the bucket and gutted it in one stroke, without a sound.",
   "image": "illustrations/ecl-067-good-knife.webp",
   "caption": "Good knife."
  },
@@ -2396,7 +2396,7 @@
  {
   "book": "ecl",
   "chapter": "ch072",
-  "after": "Then the wind took them, and they turned north-west, and Duskwater fell away behind.",
+  "after": "They turned north-west, and Duskwater fell away behind.",
   "image": "illustrations/ecl-069-north-west.webp",
   "caption": "North-west."
  },
@@ -2531,7 +2531,7 @@
   "chapter": "ch076",
   "after": "Xie Ya looked at her for a long, long moment.",
   "image": "illustrations/ecl-073-the-valley.webp",
-  "caption": "Ling'er."
+  "caption": "Ya'er."
  },
  {
   "book": "ecl",
