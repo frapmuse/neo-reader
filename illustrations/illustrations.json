@@ -3414,5 +3414,600 @@
   "after": "\"That's him,\" she told everyone. \"I told you he'd come back.\"",
   "image": "illustrations/ecl-147-the-first-bell.webp",
   "caption": "The First Bell."
+ },
+ {
+  "book": "bmt",
+  "chapter": "ch068",
+  "after": "Ye Shuo sat down on the bench beside him.",
+  "image": "illustrations/bmt-068-the-keeper-talks.webp",
+  "caption": "Old Pan by the river."
+ },
+ {
+  "book": "bmt",
+  "chapter": "ch069",
+  "after": "It was terrible. Ye Shuo drank it anyway.",
+  "image": "illustrations/bmt-069-two-letters.webp",
+  "caption": "Terrible tea with a man from Ba."
+ },
+ {
+  "book": "bmt",
+  "chapter": "ch070",
+  "after": "\"From Ba,\" he said softly. \"I thought I smelled pepper.\"",
+  "image": "illustrations/bmt-070-dinner-on-the-north-bank.webp",
+  "caption": "The third guest."
+ },
+ {
+  "book": "bmt",
+  "chapter": "ch071",
+  "after": "Fan Yuqing stood very still in the hot courtyard.",
+  "image": "illustrations/bmt-071-what-the-wife-counted.webp",
+  "caption": "News from Langzhong."
+ },
+ {
+  "book": "bmt",
+  "chapter": "ch072",
+  "after": "Ye Shuo stood very still in the mud.",
+  "image": "illustrations/bmt-072-the-seventh-month.webp",
+  "caption": "The river is lower than anyone remembers."
+ },
+ {
+  "book": "bmt",
+  "chapter": "ch083",
+  "after": "The Emperor of Wei looked at her for a long moment. Then he looked at Sima Yi, who said nothing at all.",
+  "image": "illustrations/bmt-083-up-the-rope.webp",
+  "caption": "The Emperor listens."
+ },
+ {
+  "book": "bmt",
+  "chapter": "ch084",
+  "after": "He went back into the little room and came out with a bundle wrapped in an old cloth, and unwrapped it on the bench. Inside was a length of rope as long as a man's forearm, burned at one end, cut clean at the other. Black and red horsehair, braided in four strands, so tight it was almost hard.",
+  "image": "illustrations/bmt-084-the-sweeper-of-the-southern-palace.webp",
+  "caption": "The rope from the well."
+ },
+ {
+  "book": "bmt",
+  "chapter": "ch085",
+  "after": "He took his hands out of his sleeves, and held them loosely in front of him, still.",
+  "image": "illustrations/bmt-085-the-ferry-at-mengjin.webp",
+  "caption": "The ferry at Mengjin."
+ },
+ {
+  "book": "bmt",
+  "chapter": "ch086",
+  "after": "He sat on the step of his hut at the old bend in the thin winter sun, a small leathery man of seventy-four with a fisherman's cap and no front teeth, and turned the rope over and over in his crooked hands, and shook his head.",
+  "image": "illustrations/bmt-086-report-twenty.webp",
+  "caption": "Old Pan and the braid."
+ },
+ {
+  "book": "bmt",
+  "chapter": "ch087",
+  "after": "Ye Weixing found him on the wall when he came down from the tower, standing in the warm dark above the gate with the cicadas loud in the valley.",
+  "image": "illustrations/bmt-087-fire-in-the-gorges.webp",
+  "caption": "On the wall at night."
+ },
+ {
+  "book": "bmt",
+  "chapter": "ch088",
+  "after": "He tied it round the branch, over the rubbed place, in a plain soldier's knot.",
+  "image": "illustrations/bmt-088-a-strip-of-black-cloth.webp",
+  "caption": "An answer on the willow."
+ },
+ {
+  "book": "ecl",
+  "chapter": "ch093",
+  "after": "The girl with the carry pole was frowning at him.",
+  "image": "illustrations/ecl-093-maker-unknown.webp",
+  "caption": "The girl with the carry pole."
+ },
+ {
+  "book": "ecl",
+  "chapter": "ch094",
+  "after": "He went from cloth to cloth.",
+  "image": "illustrations/ecl-094-the-rubble-market.webp",
+  "caption": "A melon seller's face at the Rubble Market."
+ },
+ {
+  "book": "ecl",
+  "chapter": "ch095",
+  "after": "He laid the stone in it.",
+  "image": "illustrations/ecl-095-six-stones-and-seven-rivers.webp",
+  "caption": "Waking a sleeping vein in the violet river."
+ },
+ {
+  "book": "ecl",
+  "chapter": "ch096",
+  "after": "There was no sound.",
+  "image": "illustrations/ecl-096-quiet.webp",
+  "caption": "The sword that makes no sound."
+ },
+ {
+  "book": "ecl",
+  "chapter": "ch097",
+  "after": "Not to Ye Shuo. To the sword.",
+  "image": "illustrations/ecl-097-snow-crane.webp",
+  "caption": "Elder Bai bows to the sword."
+ },
+ {
+  "book": "ecl",
+  "chapter": "ch098",
+  "after": "Then she laid down her carry pole on the stone, and knelt on the step, and bowed until her forehead touched the ground.",
+  "image": "illustrations/ecl-098-third-senior-sister.webp",
+  "caption": "An Ning bows as his third disciple."
+ },
+ {
+  "book": "ecl",
+  "chapter": "ch099",
+  "after": "An Ning's breath went out of her in a long shaking hiss.",
+  "image": "illustrations/ecl-099-west-of-the-red-sand.webp",
+  "caption": "The kind uncle with three fingers."
+ },
+ {
+  "book": "ecl",
+  "chapter": "ch100",
+  "after": "He found An Ning in the long hut, kneeling in the straw with Pei's head in her lap.",
+  "image": "illustrations/ecl-100-the-black-gate.webp",
+  "caption": "Thirty-seven children and one lamp."
+ },
+ {
+  "book": "ecl",
+  "chapter": "ch101",
+  "after": "And the light came.",
+  "image": "illustrations/ecl-101-the-fire-without-a-heart.webp",
+  "caption": "An Ning's first shield."
+ },
+ {
+  "book": "ecl",
+  "chapter": "ch102",
+  "after": "Duo Duo screamed her name and started to climb.",
+  "image": "illustrations/ecl-102-somebody-took-the-fire.webp",
+  "caption": "Jia Jia and the gold fire."
+ },
+ {
+  "book": "ecl",
+  "chapter": "ch148",
+  "after": "After a while, one by one, the others came down the path.",
+  "image": "illustrations/ecl-148-the-first-vessel.webp",
+  "caption": "Madam Qu comes home."
+ },
+ {
+  "book": "ecl",
+  "chapter": "ch149",
+  "after": "The ninth and tenth were closed.",
+  "image": "illustrations/ecl-149-seventy-names.webp",
+  "caption": "Ten caves by the fall, two still closed."
+ },
+ {
+  "book": "ecl",
+  "chapter": "ch150",
+  "after": "Then there was a small hiss, like a hot stone dropped in a bucket, and An Ning's hand closed on something in the air and came away, and when she opened it there was a thin gold needle as long as a finger lying across her palm, smoking.",
+  "image": "illustrations/ecl-150-the-red-lotus.webp",
+  "caption": "An Ning draws out the sun nail."
+ },
+ {
+  "book": "ecl",
+  "chapter": "ch151",
+  "after": "They went into the reeds all round the pool.",
+  "image": "illustrations/ecl-151-burning-reeds.webp",
+  "caption": "The marsh catches fire."
+ },
+ {
+  "book": "ecl",
+  "chapter": "ch152",
+  "after": "Then, very slowly, it put its nose down into his bleeding palm.",
+  "image": "illustrations/ecl-152-the-cinder-colt.webp",
+  "caption": "Lan Bao and Ember."
+ },
+ {
+  "book": "ecl",
+  "chapter": "ch153",
+  "after": "Hong Lian walked down into the crater.",
+  "image": "illustrations/ecl-153-the-lotus-pool.webp",
+  "caption": "The wedding at the Lotus Pool."
+ },
+ {
+  "book": "ecl",
+  "chapter": "ch154",
+  "after": "Ye Shuo folded the breath away again.",
+  "image": "illustrations/ecl-154-fire-wind-and-iron.webp",
+  "caption": "The Valley Master kneels."
+ },
+ {
+  "book": "ecl",
+  "chapter": "ch155",
+  "after": "She heard him coming, and did not turn round.",
+  "image": "illustrations/ecl-155-the-red-elder.webp",
+  "caption": "The water is warm again."
+ },
+ {
+  "book": "ecl",
+  "chapter": "ch156",
+  "after": "Lan Bao sat up. His face was shining.",
+  "image": "illustrations/ecl-156-seven-columns.webp",
+  "caption": "Lan Bao bows with tea."
+ },
+ {
+  "book": "ecl",
+  "chapter": "ch157",
+  "after": "He was cutting a line into the stone.",
+  "image": "illustrations/ecl-157-the-lamp-at-the-gate.webp",
+  "caption": "Gu Wei at the heart stone."
+ },
+ {
+  "book": "ecl",
+  "chapter": "ch158",
+  "after": "Qin Yao knelt down on the other side of the stone. She looked at the cuts. Then at the paper.",
+  "image": "illustrations/ecl-158-the-sword-at-his-neck.webp",
+  "caption": "The heart stone."
+ },
+ {
+  "book": "ecl",
+  "chapter": "ch159",
+  "after": "Then Tang Yue got up from the bench, wiped her eyes on her sleeve, took the knife she used for cutting herbs, pricked her thumb, and pressed it onto the first token before anyone could stop her.",
+  "image": "illustrations/ecl-159-four-in-the-alchemy-hall.webp",
+  "caption": "Four tokens."
+ },
+ {
+  "book": "ecl",
+  "chapter": "ch160",
+  "after": "Gu Wei did not run. He knelt in front of the heart stone with the mallet in his lap, and looked at the green light running through the cuts he had made, and his thin old face was wet.",
+  "image": "illustrations/ecl-160-the-last-line.webp",
+  "caption": "The ridge wakes."
+ },
+ {
+  "book": "ecl",
+  "chapter": "ch161",
+  "after": "Xie Ya bowed to him. It was a deep bow, very polite, and very correct, and when she straightened up her lovely grave face was perfectly calm.",
+  "image": "illustrations/ecl-161-two-roads.webp",
+  "caption": "I already have a Teacher."
+ },
+ {
+  "book": "ecl",
+  "chapter": "ch162",
+  "after": "She looked at him a moment longer. Then she turned back to Yan Che, and something in her old face that might have been a smile came and went.",
+  "image": "illustrations/ecl-162-ghost-king-valley.webp",
+  "caption": "The Valley Master."
+ },
+ {
+  "book": "ecl",
+  "chapter": "ch163",
+  "after": "It was a piece of red thread, knotted three times. Then a space. Then twice.",
+  "image": "illustrations/ecl-163-ten-thousand-stones.webp",
+  "caption": "Three and two."
+ },
+ {
+  "book": "ecl",
+  "chapter": "ch164",
+  "after": "They tied a rope under Lin Hao's arms and ran it up over the beam of the broken crane, and hauled him out over the river, until he hung above the black water with his boots a man's height from the ice.",
+  "image": "illustrations/ecl-164-ash-ford.webp",
+  "caption": "The crane over the river."
+ },
+ {
+  "book": "ecl",
+  "chapter": "ch165",
+  "after": "He caught it face down, bright side against his palm, so that it saw nothing but the inside of his hand.",
+  "image": "illustrations/ecl-165-the-mirror-over-the-water.webp",
+  "caption": "Eyes can be covered."
+ },
+ {
+  "book": "ecl",
+  "chapter": "ch166",
+  "after": "Kun Mei stood in the doorway in her patched jacket with her bare feet on the frozen boards and her old gutting knife in her hand.",
+  "image": "illustrations/ecl-166-old-kuns-lake.webp",
+  "caption": "Get off my house."
+ },
+ {
+  "book": "ecl",
+  "chapter": "ch167",
+  "after": "Kun Mei held it. She turned it in her hand, and the faint wind ripple in the steel caught the gold light.",
+  "image": "illustrations/ecl-167-ten-days.webp",
+  "caption": "Light, for fast people."
+ },
+ {
+  "book": "ecl",
+  "chapter": "ch168",
+  "after": "Then she walked up the last ten steps and through Heaven's Gate.",
+  "image": "illustrations/ecl-168-a-hundred-and-twelve-breaths.webp",
+  "caption": "Heaven's Gate."
+ },
+ {
+  "book": "ecl",
+  "chapter": "ch169",
+  "after": "They found a place in the high fork of an old oak at the edge of the herb grounds, and lay along the branches, and waited.",
+  "image": "illustrations/ecl-169-the-patient-hunter.webp",
+  "caption": "The Mistwood."
+ },
+ {
+  "book": "ecl",
+  "chapter": "ch170",
+  "after": "An Ning stood up out of the bracken with her hood thrown back and her serious face very white.",
+  "image": "illustrations/ecl-170-dont-be-there.webp",
+  "caption": "Dawn light, under water."
+ },
+ {
+  "book": "ecl",
+  "chapter": "ch171",
+  "after": "Yan Che stood very still and let her, the way he always did, and then put one hand on her head for a moment before he let go.",
+  "image": "illustrations/ecl-171-reported-dead.webp",
+  "caption": "Home for one night."
+ },
+ {
+  "book": "ecl",
+  "chapter": "ch172",
+  "after": "Han Lu took the cup she held out to him.",
+  "image": "illustrations/ecl-172-count-to-forty.webp",
+  "caption": "My tea."
+ },
+ {
+  "book": "neo",
+  "chapter": "176",
+  "after": "The plain went on and on, brown and green and flat, under a huge pale sky.",
+  "image": "illustrations/neo-176-three-days-march.webp",
+  "caption": "The Wangyue column takes the back of the Jin march."
+ },
+ {
+  "book": "neo",
+  "chapter": "177",
+  "after": "On the south bank, the horsemen came out of the dark.",
+  "image": "illustrations/neo-177-the-back-of-the-road.webp",
+  "caption": "The night raid at the ford."
+ },
+ {
+  "book": "neo",
+  "chapter": "178",
+  "after": "Xian Zhen drew the field in the dust with the end of a spear.",
+  "image": "illustrations/neo-178-brushwood.webp",
+  "caption": "The plan for Chengpu."
+ },
+ {
+  "book": "neo",
+  "chapter": "179",
+  "after": "And the first chariot, the high green one in front, came straight at Dian Wei.",
+  "image": "illustrations/neo-179-the-dust-of-chengpu.webp",
+  "caption": "Dian Wei stops Fu Hao's chariot."
+ },
+ {
+  "book": "neo",
+  "chapter": "191",
+  "after": "He knew the name. Every man in Wangyue who had ever sat at the council table with the old minister knew it, though the old minister himself had never once said it aloud.",
+  "image": "illustrations/neo-191-the-shield-stays-home.webp",
+  "caption": "Two armies across the river."
+ },
+ {
+  "book": "neo",
+  "chapter": "192",
+  "after": "When he looked back, the white horse was running loose through the burning tents, and Liu Laozhi was standing at the crossroads with his spear, breathing hard, shouting to his men to stop chasing and start putting out the fires in the grain carts.",
+  "image": "illustrations/neo-192-five-thousand-at-luojian.webp",
+  "caption": "The night raid at Luojian."
+ },
+ {
+  "book": "neo",
+  "chapter": "193",
+  "after": "On the far wall, for a moment, Ye Feng thought he saw a figure stop. A tall man, in something that caught the last of the sun like gold. He stood very still on the battlements of Shouyang, looking across the river at Bagong Mountain. Then somebody beside him touched his arm, and he turned away.",
+  "image": "illustrations/neo-193-the-envoy-who-told-the-truth.webp",
+  "caption": "Purple cloaks on the slopes."
+ },
+ {
+  "book": "neo",
+  "chapter": "194",
+  "after": "Wei's grey line closed up and formed into a column and marched away north along the far bank in good order, with the last of its frightened Qin conscripts walking in the middle. Wei did not look back. But as his cart rolled past the end of the Wangyue line, he lifted one hand from his sleeve, very briefly, the same small polite greeting he had made across the river at dawn on the first day.",
+  "image": "illustrations/neo-194-wind-and-cranes.webp",
+  "caption": "Wei marches north."
+ },
+ {
+  "book": "neo",
+  "chapter": "195",
+  "after": "Dian Wei looked at his own hand as if it had surprised him. Then he pulled the new man up out of the snow by the collar, and slapped him on the back hard enough to stagger him, and walked off toward the barracks with his arm round his shoulders, already talking about fords.",
+  "image": "illustrations/neo-195-the-marquis-of-the-moon-ford.webp",
+  "caption": "Dian Wei welcomes the new man."
+ },
+ {
+  "book": "neo",
+  "chapter": "196",
+  "after": "For a long moment the big man on the horse simply looked at him, with the snow settling on his black brows and his shoulders, and his face doing something complicated that he plainly did not want it to do.",
+  "image": "illustrations/neo-196-something-of-yours.webp",
+  "caption": "Gongsun Hao on the ice."
+ },
+ {
+  "book": "neo",
+  "chapter": "197",
+  "after": "Ning Shou looked down at his own large hands, lying in his lap.",
+  "image": "illustrations/neo-197-the-seal-cutter.webp",
+  "caption": "The old seal-cutter's hands."
+ },
+ {
+  "book": "neo",
+  "chapter": "198",
+  "after": "Ye Feng went down to Lantern Lane himself to see it done, with Ye Xing, and stood in the doorway of the little shop in the cold while the old man bent over his stone with the crystal hanging from its string, and his knife moved in tiny sure strokes, and the dust fell away.",
+  "image": "illustrations/neo-198-two-at-the-gate.webp",
+  "caption": "A new seal with a hidden moon."
+ },
+ {
+  "book": "neo",
+  "chapter": "199",
+  "after": "Liu Laozhi took it, and looked at the fire-trenches and the timber sills and the first grey courses of wall going up on the gravel in the wind, and then at the big bearded Shield General with his strapped arm and his tired kind eyes.",
+  "image": "illustrations/neo-199-frost-footing.webp",
+  "caption": "The garrison yard on the gravel."
+ },
+ {
+  "book": "neo",
+  "chapter": "200",
+  "after": "Then he jammed his torch upright in a crack in the ice, and took the two papers, and held them side by side in the flickering light.",
+  "image": "illustrations/neo-200-a-letter-in-another-hand.webp",
+  "caption": "Two hands, one seal."
+ },
+ {
+  "book": "sah",
+  "chapter": "073",
+  "after": "Lu Bu breathed out slowly, a long white plume.",
+  "image": "illustrations/sah-073-what-a-spear-is-worth.webp",
+  "caption": "Lu Bu will not trade her spear."
+ },
+ {
+  "book": "sah",
+  "chapter": "074",
+  "after": "Pu Yan's stall was the last in the row.",
+  "image": "illustrations/sah-074-the-copyist-at-the-east-gate.webp",
+  "caption": "Pu Yan, the copyist of Changzi."
+ },
+ {
+  "book": "sah",
+  "chapter": "075",
+  "after": "The old one he gave to Ah Rou.",
+  "image": "illustrations/sah-075-the-old-man-thinks.webp",
+  "caption": "The true book goes into hiding."
+ },
+ {
+  "book": "sah",
+  "chapter": "076",
+  "after": "\"Show me again,\" she said.",
+  "image": "illustrations/sah-076-the-turning-of-the-year.webp",
+  "caption": "Lan learns her father's form."
+ },
+ {
+  "book": "sah",
+  "chapter": "077",
+  "after": "Mother Tang came forward through the crowd with the flour sack.",
+  "image": "illustrations/sah-077-the-spring-assize.webp",
+  "caption": "The bond is paid."
+ },
+ {
+  "book": "sah",
+  "chapter": "088",
+  "after": "Across the table, Lu Bu had not moved. He sat with his great arms folded on the board and his face like a carved wall, looking at the lamp. He had heard most of it before, in pieces, over three years. But not all of it together, in one telling, at one table.",
+  "image": "illustrations/sah-088-blue-to-the-elbows.webp",
+  "caption": "Yue Ling tells her story."
+ },
+ {
+  "book": "sah",
+  "chapter": "089",
+  "after": "Lan reached over from the bench and took his hand, and he let her. Nobody told him not to worry. Nobody in that kitchen would have insulted him with it.",
+  "image": "illustrations/sah-089-a-letter-in-the-cloth.webp",
+  "caption": "A letter in the cloth."
+ },
+ {
+  "book": "sah",
+  "chapter": "090",
+  "after": "When they stopped to rest, he walked out into the yard and picked up one of the blunt arrows from the dust, and turned it over in his great fingers, and looked at the rag knob on the end.",
+  "image": "illustrations/sah-090-blunt-arrows.webp",
+  "caption": "Blunt arrows."
+ },
+ {
+  "book": "sah",
+  "chapter": "091",
+  "after": "Near the end of the afternoon, the driver of the hundred and sixty-third cart came round to the tail of his cart to untie the ropes while Lu Bu was busy at the head, and stood for a moment close beside her with his back to the other drivers. He was an old man with a brown wrinkled face and a red coat that hung on him like a sack. She did not know him.",
+  "image": "illustrations/sah-091-two-hundred-carts.webp",
+  "caption": "Two hundred carts."
+ },
+ {
+  "book": "sah",
+  "chapter": "092",
+  "after": "Yue Ling went through the gap like a shadow, the way Wei Shan had taught her to go through the reeds, and along the back of the horse lines in the dark, past the sleeping oxen, to the far end by the stream.",
+  "image": "illustrations/sah-092-the-turning.webp",
+  "caption": "Into Duan's camp."
+ },
+ {
+  "book": "sah",
+  "chapter": "093",
+  "after": "Wei Shan went on waxing her bowstring with long slow strokes, as if Yue Ling were not standing there at all.",
+  "image": "illustrations/sah-093-feet-first.webp",
+  "caption": "Wei Shan by the embers."
+ },
+ {
+  "book": "sah",
+  "chapter": "094",
+  "after": "And beside it, pressed deep into the mud with the side of a hand, was the print of a bare foot.",
+  "image": "illustrations/sah-094-what-qi-counted.webp",
+  "caption": "An answer at the stream."
+ },
+ {
+  "book": "sah",
+  "chapter": "095",
+  "after": "Yue Ling ran for the shadow.",
+  "image": "illustrations/sah-095-the-shadow-of-the-east-stand.webp",
+  "caption": "Running for the shadow."
+ },
+ {
+  "book": "sah",
+  "chapter": "096",
+  "after": "She dragged herself forward on her left knee and her two elbows, across the crack, with White Lotus in both hands, and set the round iron cap of the butt very gently against the hollow of Wei Shan's throat.",
+  "image": "illustrations/sah-096-lower-than-it-feels-right.webp",
+  "caption": "I yield."
+ },
+ {
+  "book": "sah",
+  "chapter": "097",
+  "after": "Yue Ling sat very still on her upturned basket in the bright noon yard, with the letter in her lap and the grey and white arrow across her knees.",
+  "image": "illustrations/sah-097-a-white-jade-lotus.webp",
+  "caption": "The letter about the lotus."
+ },
+ {
+  "book": "neo",
+  "chapter": "180",
+  "after": "\"The Wind Riders,\" he said. \"My brother Ye Chuan leads them, and my sister rode at their head today. Teach them both everything.\"",
+  "image": "illustrations/neo-180-a-word-kept.webp",
+  "caption": "Xu Chen joins Wangyue."
+ },
+ {
+  "book": "bmt",
+  "chapter": "ch089",
+  "after": "Ye Shuo read it standing in the gate, with the courier still on his knees and the gate guards pretending not to look.",
+  "image": "illustrations/bmt-089-the-hostage-prince.webp",
+  "caption": "The Emperor's letter."
+ },
+ {
+  "book": "bmt",
+  "chapter": "ch090",
+  "after": "Fan Yuqing held up the coat by the shoulders, and he turned round and put his arms into it, and she smoothed it down his back with both hands and then left them there, flat, for a long moment.",
+  "image": "illustrations/bmt-090-two-answers.webp",
+  "caption": "A warmer coat."
+ },
+ {
+  "book": "bmt",
+  "chapter": "ch091",
+  "after": "And then, very slowly, he lifted his maimed left hand and touched it with the stump of his missing fingers, the way a man might touch the face of someone he had thought was dead.",
+  "image": "illustrations/bmt-091-the-groom-at-wan.webp",
+  "caption": "Old Shen and the rope."
+ },
+ {
+  "book": "bmt",
+  "chapter": "ch092",
+  "after": "Then the rider on the ridge lifted his hand too.",
+  "image": "illustrations/bmt-092-the-rider-on-the-ridge.webp",
+  "caption": "Hands raised across the meadow."
+ },
+ {
+  "book": "ecl",
+  "chapter": "ch173",
+  "after": "Then he knelt, stiffly, the way old men kneel, and put his hand flat on the stone floor in front of the little wooden box, and bowed his head until his white beard touched the ground.",
+  "image": "illustrations/ecl-173-an-old-friend-from-the-north.webp",
+  "caption": "At the shrine of names."
+ },
+ {
+  "book": "ecl",
+  "chapter": "ch174",
+  "after": "He sat at the head of the table with his one hand flat on the wood in front of him and said it in short, hard sentences, as if each one cost him something, and the six others sat round him and did not interrupt once.",
+  "image": "illustrations/ecl-174-the-guest.webp",
+  "caption": "Han Lu tells it."
+ },
+ {
+  "book": "ecl",
+  "chapter": "ch175",
+  "after": "Then he reached out past Ye Shuo's shoulder and laid his hand flat on the neck of the nearer white horse, and stood there with his eyes half closed, the way a man stands by a warm stove.",
+  "image": "illustrations/ecl-175-the-inn-at-three-roads.webp",
+  "caption": "The old man in the yard."
+ },
+ {
+  "book": "ecl",
+  "chapter": "ch176",
+  "after": "Then he put out his hand and closed it round the worn grip.",
+  "image": "illustrations/ecl-176-forty-days.webp",
+  "caption": "Han Lu's old sword."
+ },
+ {
+  "book": "ecl",
+  "chapter": "ch177",
+  "after": "And the bare edge of it lay for one breath across the back of the old hermit's wrist.",
+  "image": "illustrations/ecl-177-the-crossing-on-the-grey-river.webp",
+  "caption": "The crossing at Willow Steps."
  }
 ]
