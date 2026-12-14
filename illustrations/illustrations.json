@@ -1402,7 +1402,7 @@
  {
   "book": "ecl",
   "chapter": "ch006",
-  "after": "Something in him went click.",
+  "after": "Something in him went *click*.",
   "image": "illustrations/ecl-005-seven-rivers-ink.webp",
   "caption": "The grey place moves."
  },
@@ -2725,7 +2725,7 @@
  {
   "book": "ecl",
   "chapter": "ch084",
-  "after": "He laid the three pale slips on it, side by side.",
+  "after": "Four pale green slips lay on the floor of the hut.",
   "image": "illustrations/ecl-084-the-shelf-by-the-wall-ink.webp",
   "caption": "Three new slips on the old lectern."
  },
@@ -3061,7 +3061,7 @@
  {
   "book": "ecl",
   "chapter": "ch127",
-  "after": "“Well,” said the old man. “You didn’t come out an old man.”",
+  "after": "\"Well,\" said the old man. \"You didn't come out an old man.\"",
   "image": "illustrations/ecl-127-when-the-sky-comes-ink.webp",
   "caption": "He comes out with a soul."
  },
@@ -4286,7 +4286,7 @@
  {
   "book": "ecl",
   "chapter": "ch202",
-  "after": "He looked up. Out of the black sky, slow and silent, the first snow had begun to fall. It came down past the lantern in fat white flakes, settling on An Ning's shawl, on the frozen rubble, on the road.",
+  "after": "He looked up. Out of the black sky, slow and silent, the first snow had begun to fall. It came down past the lantern in fat white flakes, settling on Xu Qing's shawl, on the frozen rubble, on the road.",
   "image": "illustrations/ecl-202-ash-in-the-quarry.webp",
   "caption": "Ash in the quarry."
  },
