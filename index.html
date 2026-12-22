@@ -119,6 +119,53 @@ h1,h2,h3{font-family:var(--display);font-weight:400;text-wrap:balance;margin:0}
 .el-dark{--e:#000;color:#000;-webkit-text-stroke:.6px #8a8fa3;paint-order:stroke fill;text-shadow:0 0 4px rgba(200,205,220,.25)}
 .el-all{background:linear-gradient(90deg,#c0c8d0,#9be8cf,#4fb8ff,#ff6a3d,#d9a052,#fff1a8,#a77bff);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none;filter:drop-shadow(0 0 6px rgba(200,160,255,.45))}
 .t1{--c:#b4b4b4}.t2{--c:#62e0a0}.t3{--c:#6fb1ff}.t4{--c:#cf95ff}.t5{--c:#ffa449}.t6{--c:#ff5e57}
+/* ==== ECLIPSE PANELS (book ecn, built by eclipse_panel.py) ==== */
+.xp{--k:#b9a4ff;--kg:rgba(150,120,255,.34);font-size:.93rem;border-radius:12px;padding:0;border:1px solid color-mix(in srgb,var(--k) 38%,transparent);
+ background:radial-gradient(120% 90% at 100% 0,color-mix(in srgb,var(--k) 15%,transparent),transparent 60%),linear-gradient(180deg,#191528,#0e0c18);
+ box-shadow:0 6px 22px rgba(10,6,30,.28);color:#ece8f6}
+.xp::before,.xp::after{content:none}
+.xp p{margin:0;padding:0}.xp p+p{border:0}
+.xp .xi{width:20px;height:20px;flex:none;fill:none;stroke:var(--k);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 0 5px var(--kg))}
+.xl{font:800 .66rem var(--ui);letter-spacing:.13em;text-transform:uppercase;color:var(--k)}
+.xc{display:inline-block;font-weight:700;font-size:.8em;line-height:1.5;padding:1px 9px;margin:2px 3px 2px 0;border-radius:999px;color:var(--c,#cfc8e6);border:1px solid color-mix(in srgb,var(--c,#cfc8e6) 45%,transparent);background:color-mix(in srgb,var(--c,#cfc8e6) 13%,transparent)}
+.xc.ok{--c:#7fe3a8}.xc.bad{--c:#ff8f82}
+.xr1{--c:#8fdc9c}.xr2{--c:#6fc0ff}.xr3{--c:#c79bff}.xr4{--c:#ffa95c}.xr5,.xr6{--c:#ff6f66}.xr7,.xr8,.xr9{--c:#ffd25a}
+.xg-yellow{--c:#f2c94c}.xg-earth{--c:#cf9558}.xg-sky{--c:#5bb6e8}.xg-heaven{--c:#ffdf7a}.xg-immortal{--c:#ff5068}
+.xe-moon{--c:#b59bff;--k:#b59bff}.xe-earthheart{--c:#f0b45a;--k:#f0b45a}.xe-water{--c:#5cc3ff}.xe-fire{--c:#ff8350}.xe-earth{--c:#d9a45c}.xe-metal{--c:#dfe6ee}.xe-wind{--c:#8fe8cd}.xe-light,.xe-sun{--c:#ffe58a}.xe-chaos{--c:#d08bff}.xe-blood{--c:#ff8fa0}
+.xt-break{--k:#ffd27a;--kg:rgba(255,200,90,.4)}.xt-beast{--k:#ffab6b;--kg:rgba(255,150,80,.35)}.xt-pill{--k:#7fe3a8;--kg:rgba(110,225,160,.35)}
+.xt-rune{--k:#7cc8ff;--kg:rgba(100,185,255,.38)}.xt-fire{--k:#ff9a5c;--kg:rgba(255,140,80,.38)}.xt-blood{--k:#ff8fa0;--kg:rgba(255,110,130,.36)}
+.xt-vein{--k:#5cc3ff;--kg:rgba(80,185,255,.4)}.xt-sword{--k:#d7d3ea;--kg:rgba(200,195,235,.32)}.xt-eye{--k:#f3dc92;--kg:rgba(240,215,130,.32)}
+.xt-body{--k:#e9dcc0;--kg:rgba(235,220,190,.3)}.xt-item,.xt-bag{--k:#e6c389;--kg:rgba(230,190,120,.3)}.xt-world,.xt-pack{--k:#b9a4ff}
+.xent{display:flex;gap:12px;align-items:flex-start;padding:12px 14px}.xent>div{min-width:0;flex:1}.xent .xi{margin-top:2px;width:24px;height:24px}
+.xent+.xent,.xsay+.xent,.xent+.xsay{border-top:1px solid rgba(255,255,255,.07)!important}
+.xent .xl{display:block;margin-bottom:1px}
+.xname{font:400 1.16rem/1.35 var(--display);color:#fff;margin-right:6px}
+.xent.xe-moon .xname,.xent.xe-earthheart .xname{color:var(--c)}
+.xp .xnote{margin-top:4px;color:#cfc9df;line-height:1.55}
+.xp .xsay{padding:9px 14px;color:#ddd7ee;font-style:italic;line-height:1.6}
+.xp-card>.xsay+.xsay{padding-top:0}.xp-card>.xsay:last-child{color:#ffdf9e}
+.xp-talk{display:flex;gap:12px;align-items:center;padding:4px 12px 4px 14px;border-radius:14px;background:radial-gradient(60% 160% at 0 50%,rgba(150,110,255,.3),transparent),linear-gradient(180deg,#1b1630,#110d1e)}
+.xp-talk>div{min-width:0;flex:1}.xp-talk .xmoon{flex:none;width:22px;height:22px;box-shadow:0 0 0 1.5px #ffdc93,0 0 9px 2px rgba(255,205,110,.6)}
+.xp-talk .xsay{padding:8px 0;color:#d9c9ff}.xp-talk .xsay+.xsay{padding-top:0}.xp-talk .xsay+.xsay:last-child{color:#ffdf9e}
+.xhead{padding:11px 14px;font:800 .74rem var(--ui);letter-spacing:.22em;text-align:center;color:#ffe2a0;background:linear-gradient(90deg,transparent,rgba(255,205,110,.2),transparent);border-bottom:1px solid rgba(255,205,110,.28)}
+.xbreak{padding:16px 14px 14px;text-align:center;background:radial-gradient(70% 130% at 50% 0,rgba(255,205,110,.3),transparent)}
+.xbreak .xl{display:block}.xbreak b,.xbreak em{font:400 1.42rem/1.3 var(--display);color:#fff}.xbreak em{color:#ffd27a;text-shadow:0 0 14px rgba(255,200,90,.65)}
+.xpips{display:flex;gap:5px;width:132px;margin-top:8px}.xbreak .xpips{margin-inline:auto}
+.xpips i{flex:1;height:5px;border-radius:3px;background:rgba(255,255,255,.14)}.xpips i.on{background:linear-gradient(90deg,#ffb84d,#ffe6a3);box-shadow:0 0 8px rgba(255,200,90,.6)}
+.xp-count{--k:#ff8f82;width:fit-content;min-width:150px;margin-inline:auto;text-align:center;border-radius:999px}
+.xp-count p{padding:8px 26px;font:400 1.45rem/1.3 var(--display);color:#ffb1a7;text-shadow:0 0 14px rgba(255,110,95,.55)}
+.xp-status{--k:#ffd27a;border-color:rgba(255,210,122,.5)}
+.xp-status header{display:grid;grid-template-columns:52px minmax(0,1fr);column-gap:13px;align-items:center;padding:15px 14px 13px;background:linear-gradient(100deg,rgba(255,205,110,.16),transparent 70%);border-bottom:1px solid rgba(255,210,122,.28)}
+.xmoon{grid-row:1/4;width:46px;height:46px;border-radius:50%;background:#07050d;box-shadow:0 0 0 2px #ffdc93,0 0 12px 3px rgba(255,205,110,.75),0 0 30px 6px rgba(150,110,255,.4)}
+.xp-status .xn{font:400 1.2rem/1.2 var(--display);letter-spacing:.1em;color:#fff}.xrealm{font-weight:700;color:#e9dfc6}.xrealm em{font-style:normal;color:#ffd27a}
+.xp .xrow{display:grid;grid-template-columns:20px 74px minmax(0,1fr);gap:8px;align-items:center;padding:8px 14px}
+.xp .xrow+.xrow{border-top:1px solid rgba(255,255,255,.07)}.xval{min-width:0}.xv{color:#fff;font-weight:700;margin-right:4px}.xs{color:#a9a2c0;font-size:.88em;margin-right:4px}
+.xrow .xi{opacity:.9}
+.xw{font-style:normal;font-weight:700;color:var(--w,#fff)}
+.xw-r1{--w:#8fdc9c}.xw-r2{--w:#6fc0ff}.xw-r3{--w:#c79bff}.xw-r4{--w:#ffa95c}.xw-r5,.xw-r6{--w:#ff6f66}.xw-r7,.xw-r8,.xw-r9{--w:#ffd25a}
+.xw-qi{--w:#8fe0ea}.xw-num{--w:#ffd27a}.xw-realm{--w:#ffd27a}.xw-pill{--w:#7fe3a8}.xw-beast{--w:#ffab6b}.xw-blood{--w:#ff8fa0}.xw-sword{--w:#d7d3ea}
+.xw-g-yellow{--w:#f2c94c}.xw-g-earth{--w:#cf9558}.xw-g-sky{--w:#5bb6e8}.xw-g-heaven{--w:#ffdf7a}.xw-g-immortal{--w:#ff5068}
+.xw-f-moon{--w:#b59bff}.xw-f-earthheart{--w:#f0b45a}
 .chat{font-family:var(--ui);font-size:.86rem;line-height:1.5;margin:1.2em 0;padding:10px 14px;border-radius:6px;background:var(--chat);border:1px dashed var(--line)}
 figure.ill{margin:1.6em 0;display:flex;flex-direction:column;gap:6px}
 figure.ill img{width:100%;border-radius:6px;display:block}
@@ -145,7 +192,7 @@ figure.ill figcaption{font-size:.8rem;color:var(--muted);text-align:center}
 </div></header>
 <main><div class="col" id="view"></div></main>
 <script>
-const CFG = {"books": [{"id": "neo", "title": "New Earth Online: Wrong Server Lord", "short": "Wrong Server Lord", "blurb": "A lightning strike reroutes Rizal Hamdan to the wrong server: China, 184 AD, an empty shore, and a system nobody else has.", "accent": "#33508f", "cover": "img/neo-cover.webp?v=9621f361", "data": "data/neo.bin?v=34b1edef"}, {"id": "sah", "title": "The Spear and the Halberd", "short": "The Spear and the Halberd", "blurb": "On the first morning of the world, Bai Lang plants a Gold token on a riverbank in Yingchuan and opens his free draw.", "accent": "#8a3b2f", "cover": "img/sah-cover.webp?v=6c1bed15", "data": "data/sah.bin?v=bceab1df"}, {"id": "bmt", "title": "New Earth Online: The Legend of the Blackmoon Troop", "short": "The Blackmoon Troop", "blurb": "Spring 220 AD. The King of Yue's eldest son rides west with five hundred riders and a spear seven hundred years old, into the middle of the Three Kingdoms war.", "accent": "#6e1f2e", "cover": "img/bmt-cover.webp?v=ed1d26ea", "data": "data/bmt.bin?v=c5507d37"}, {"id": "ecn", "title": "Eclipse", "short": "Eclipse", "blurb": "A general pulls a black spear from the mud and wakes as a small boy in a storm, deep in a forest of beasts, with a short black sword, a hungry marten kit and a whole world folded inside his heart.", "accent": "#1f1d2b", "cover": "img/ecn-cover.webp?v=fdba436a", "data": "data/ecn.bin?v=2f3d50f1"}, {"id": "ecl", "title": "Eclipse: Chaos Root (old)", "short": "Eclipse (old)", "blurb": "On the last morning of the war, Ye Shuo pulls a black spear from a drowned shrine and falls up a ladder to the second floor of the world, where he is sixteen again, rootless, and the only one who can see.", "accent": "#2b2440", "cover": "img/ecl-cover.webp?v=594e099d", "data": "data/ecl.bin?v=90ab5449"}], "iter": 310000, "built": "2026-12-22 17:35 UTC"};
+const CFG = {"books": [{"id": "neo", "title": "New Earth Online: Wrong Server Lord", "short": "Wrong Server Lord", "blurb": "A lightning strike reroutes Rizal Hamdan to the wrong server: China, 184 AD, an empty shore, and a system nobody else has.", "accent": "#33508f", "cover": "img/neo-cover.webp?v=9621f361", "data": "data/neo.bin?v=93450338"}, {"id": "sah", "title": "The Spear and the Halberd", "short": "The Spear and the Halberd", "blurb": "On the first morning of the world, Bai Lang plants a Gold token on a riverbank in Yingchuan and opens his free draw.", "accent": "#8a3b2f", "cover": "img/sah-cover.webp?v=6c1bed15", "data": "data/sah.bin?v=df63e896"}, {"id": "bmt", "title": "New Earth Online: The Legend of the Blackmoon Troop", "short": "The Blackmoon Troop", "blurb": "Spring 220 AD. The King of Yue's eldest son rides west with five hundred riders and a spear seven hundred years old, into the middle of the Three Kingdoms war.", "accent": "#6e1f2e", "cover": "img/bmt-cover.webp?v=ed1d26ea", "data": "data/bmt.bin?v=f0195367"}, {"id": "ecn", "title": "Eclipse", "short": "Eclipse", "blurb": "A general pulls a black spear from the mud and wakes as a small boy in a storm, deep in a forest of beasts, with a short black sword, a hungry marten kit and a whole world folded inside his heart.", "accent": "#1f1d2b", "cover": "img/ecn-cover.webp?v=fdba436a", "data": "data/ecn.bin?v=76591cad"}, {"id": "ecl", "title": "Eclipse: Chaos Root (old)", "short": "Eclipse (old)", "blurb": "On the last morning of the war, Ye Shuo pulls a black spear from a drowned shrine and falls up a ladder to the second floor of the world, where he is sixteen again, rootless, and the only one who can see.", "accent": "#2b2440", "cover": "img/ecl-cover.webp?v=594e099d", "data": "data/ecl.bin?v=6c83d462"}], "iter": 310000, "built": "2026-12-22 17:50 UTC"};
 const $ = s => document.querySelector(s);
 const view = $('#view');
 const store = {
