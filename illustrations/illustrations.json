@@ -1402,7 +1402,7 @@
  {
   "book": "ecl",
   "chapter": "ch006",
-  "after": "Something in him went *click*.",
+  "after": "Something in him went click.",
   "image": "illustrations/ecl-005-seven-rivers-ink.webp",
   "caption": "The grey place moves."
  },
@@ -3173,7 +3173,7 @@
  {
   "book": "ecl",
   "chapter": "ch128",
-  "after": "[Eclipse · seal cracked.]",
+  "after": "The spear head was black. Not dark iron.",
   "image": "illustrations/ecl-128-sixty-three.webp",
   "caption": "The spear's seal cracks."
  },
@@ -3334,7 +3334,7 @@
  {
   "book": "ecl",
   "chapter": "ch136",
-  "after": "[Chaos God's Wrath]",
+  "after": "Ye Shuo lifted the black sword and went up into it.",
   "image": "illustrations/ecl-136-the-wrath-of-the-chaos-god.webp",
   "caption": "The Wrath of the Chaos God."
  },
@@ -4650,7 +4650,7 @@
  {
   "book": "ecn",
   "chapter": "ch002",
-  "after": "[Cultivation cave · ten times faster than outside.]",
+  "after": "it came in like water through an open gate.",
   "image": "illustrations/ecl-e002-thirty-paces-of-sky.webp",
   "caption": "The world inside his heart: thirty paces wide."
  },
@@ -4699,7 +4699,7 @@
  {
   "book": "ecn",
   "chapter": "ch009",
-  "after": "[Xingmu · sprouted.]",
+  "after": "He knelt down in front of it very slowly.",
   "image": "illustrations/ecl-e009-the-star-tree-sprouts.webp",
   "caption": "The Star Tree's first two leaves."
  },

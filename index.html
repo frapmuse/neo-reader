@@ -192,7 +192,7 @@ figure.ill figcaption{font-size:.8rem;color:var(--muted);text-align:center}
 </div></header>
 <main><div class="col" id="view"></div></main>
 <script>
-const CFG = {"books": [{"id": "neo", "title": "New Earth Online: Wrong Server Lord", "short": "Wrong Server Lord", "blurb": "A lightning strike reroutes Rizal Hamdan to the wrong server: China, 184 AD, an empty shore, and a system nobody else has.", "accent": "#33508f", "cover": "img/neo-cover.webp?v=9621f361", "data": "data/neo.bin?v=094fd2ef"}, {"id": "sah", "title": "The Spear and the Halberd", "short": "The Spear and the Halberd", "blurb": "On the first morning of the world, Bai Lang plants a Gold token on a riverbank in Yingchuan and opens his free draw.", "accent": "#8a3b2f", "cover": "img/sah-cover.webp?v=6c1bed15", "data": "data/sah.bin?v=c9e73b20"}, {"id": "bmt", "title": "New Earth Online: The Legend of the Blackmoon Troop", "short": "The Blackmoon Troop", "blurb": "Spring 220 AD. The King of Yue's eldest son rides west with five hundred riders and a spear seven hundred years old, into the middle of the Three Kingdoms war.", "accent": "#6e1f2e", "cover": "img/bmt-cover.webp?v=ed1d26ea", "data": "data/bmt.bin?v=9b3e6935"}, {"id": "ecn", "title": "Eclipse", "short": "Eclipse", "blurb": "A general pulls a black spear from the mud and wakes as a small boy in a storm, deep in a forest of beasts, with a short black sword, a hungry marten kit and a whole world folded inside his heart.", "accent": "#1f1d2b", "cover": "img/ecn-cover.webp?v=fdba436a", "data": "data/ecn.bin?v=b465db25"}, {"id": "ecl", "title": "Eclipse: Chaos Root (old)", "short": "Eclipse (old)", "blurb": "On the last morning of the war, Ye Shuo pulls a black spear from a drowned shrine and falls up a ladder to the second floor of the world, where he is sixteen again, rootless, and the only one who can see.", "accent": "#2b2440", "cover": "img/ecl-cover.webp?v=594e099d", "data": "data/ecl.bin?v=25148ee2"}], "iter": 310000, "built": "2026-12-23 13:57 UTC"};
+const CFG = {"books": [{"id": "neo", "title": "New Earth Online: Wrong Server Lord", "short": "Wrong Server Lord", "blurb": "A lightning strike reroutes Rizal Hamdan to the wrong server: China, 184 AD, an empty shore, and a system nobody else has.", "accent": "#33508f", "cover": "img/neo-cover.webp?v=9621f361", "data": "data/neo.bin?v=ee18671b"}, {"id": "sah", "title": "The Spear and the Halberd", "short": "The Spear and the Halberd", "blurb": "On the first morning of the world, Bai Lang plants a Gold token on a riverbank in Yingchuan and opens his free draw.", "accent": "#8a3b2f", "cover": "img/sah-cover.webp?v=6c1bed15", "data": "data/sah.bin?v=5d533e12"}, {"id": "bmt", "title": "New Earth Online: The Legend of the Blackmoon Troop", "short": "The Blackmoon Troop", "blurb": "Spring 220 AD. The King of Yue's eldest son rides west with five hundred riders and a spear seven hundred years old, into the middle of the Three Kingdoms war.", "accent": "#6e1f2e", "cover": "img/bmt-cover.webp?v=ed1d26ea", "data": "data/bmt.bin?v=9aa04df9"}, {"id": "ecn", "title": "Eclipse", "short": "Eclipse", "blurb": "A general pulls a black spear from the mud and wakes as a small boy in a storm, deep in a forest of beasts, with a short black sword, a hungry marten kit and a whole world folded inside his heart.", "accent": "#1f1d2b", "cover": "img/ecn-cover.webp?v=fdba436a", "data": "data/ecn.bin?v=4c6daf2e"}, {"id": "ecl", "title": "Eclipse: Chaos Root (old)", "short": "Eclipse (old)", "blurb": "On the last morning of the war, Ye Shuo pulls a black spear from a drowned shrine and falls up a ladder to the second floor of the world, where he is sixteen again, rootless, and the only one who can see.", "accent": "#2b2440", "cover": "img/ecl-cover.webp?v=594e099d", "data": "data/ecl.bin?v=0ea05e2e"}], "iter": 310000, "built": "2026-12-23 17:45 UTC"};
 const $ = s => document.querySelector(s);
 const view = $('#view');
 const store = {
@@ -224,7 +224,19 @@ async function unlock(pw){
 }
 let ILLS = [];
 async function loadIlls(){
- try { const r = await fetch('illustrations/illustrations.json?t=' + Date.now(), {cache:'no-store'}); if (r.ok){ const j = await r.json(); ILLS = Array.isArray(j) ? j : (j.images || []); } } catch(e){ ILLS = []; }
+ // three tries, then the last good list kept on this device
+ for (let k = 0; k < 3; k++){
+  try { const r = await fetch('illustrations/illustrations.json?t=' + Date.now(), {cache:'no-store'});
+   if (r.ok){ const j = await r.json(); ILLS = Array.isArray(j) ? j : (j.images || []); store.set('ills', ILLS); return; } } catch(e){}
+  await new Promise(r => setTimeout(r, 700 * (k + 1)));
+ }
+ ILLS = store.get('ills', []);
+}
+// a picture that fails on a weak signal tries again, then waits for a tap
+function retryPic(im, src){
+ let k = 0;
+ im.onerror = () => { if (k++ < 4) setTimeout(() => { im.src = src + '&r=' + Date.now(); }, 900 * k); else im.alt = 'Picture did not load. Tap to try again.'; };
+ im.onclick = () => { if (im.complete && !im.naturalWidth){ k = 0; im.src = src + '&r=' + Date.now(); } };
 }
 const okSrc = s => typeof s === 'string' && /^illustrations\/[A-Za-z0-9_\-\/.]+\.(webp|png|jpe?g|gif)$/i.test(s) && !s.includes('..');
 const norm = s => String(s||'').replace(/[‘’]/g,"'").replace(/[“”]/g,'"').replace(/\s+/g,' ').trim().toLowerCase();
@@ -233,7 +245,7 @@ function placeIlls(id, cid, box){
  ILLS.filter(x => x && x.book === id && (String(x.chapter) === pid || (/^\d+$/.test(String(x.chapter)) && +x.chapter === num && !isNaN(num)) || (String(x.chapter).toLowerCase()==='prologue' && /prologue/.test(pid))) && okSrc(x.image))
   .forEach(x => {
    const fig = document.createElement('figure'); fig.className = 'ill';
-   const im = document.createElement('img'); im.src = x.image + '?v=' + encodeURIComponent(CFG.built || ''); im.alt = x.caption || ''; im.loading = 'lazy'; fig.appendChild(im);
+   const im = document.createElement('img'); const src = x.image + '?v=' + encodeURIComponent(CFG.built || ''); im.alt = x.caption || ''; im.loading = 'lazy'; retryPic(im, src); im.src = src; fig.appendChild(im);
    if (x.caption){ const c = document.createElement('figcaption'); c.textContent = x.caption; fig.appendChild(c); }
    const want = norm(x.after); let at = null;
    if (want) at = [...box.querySelectorAll(':scope > p, :scope > .panel, :scope > .chat')].find(p => norm(p.textContent).includes(want));
