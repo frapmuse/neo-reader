@@ -1,5 +1,5 @@
 // Offline cache: the app shell and the encrypted books. New version = new cache.
-const CACHE = 'library-e97d5df816';
+const CACHE = 'library-84b0ccf2a9';
 self.addEventListener('install', e => { self.skipWaiting(); });
 self.addEventListener('activate', e => {
   e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim()));
@@ -9,5 +9,5 @@ self.addEventListener('fetch', e => {
   // network first, so a new chapter shows up as soon as it is pushed; cache when offline
   e.respondWith(fetch(e.request, {cache: 'no-cache'}).then(r => {
     const copy = r.clone(); caches.open(CACHE).then(c => c.put(e.request, copy)); return r;
-  }).catch(() => caches.match(e.request, {ignoreSearch: false}).then(r => r || caches.match('./'))));
+  }).catch(() => caches.match(e.request, {ignoreSearch: false}).then(r => r || (e.request.mode === 'navigate' ? caches.match('./') : Response.error()))));
 });
